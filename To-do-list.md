@@ -1,8 +1,12 @@
 #Blog!
 ###Details:
+Priority #1
 
 #Co-op Page
 ###Details:
+Priority #2
+Static information.
+Co-op tips.
 
 #Link building
 ###Details:
