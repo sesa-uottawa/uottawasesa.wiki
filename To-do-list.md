@@ -4,7 +4,7 @@ Priority #1
 
 #Co-op Page
 ###Details:
-Priority #2
+Priority #2.
 Static information.
 Co-op tips.
 
