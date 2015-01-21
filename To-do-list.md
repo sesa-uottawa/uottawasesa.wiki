@@ -1,6 +1,6 @@
 #Blog!
 ###Details:
-Priority #1
+Priority #1.
 
 #Co-op Page
 ###Details:
