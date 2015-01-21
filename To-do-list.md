@@ -1,14 +1,14 @@
 #Blog!
-##Details:
+###Details:
 
 #Co-op Page
-##Details:
+###Details:
 
 #Link building
-##Details:
+###Details:
 
 #Photo gallery
-##Details:
+###Details:
 Embedded Instagram
 
 
