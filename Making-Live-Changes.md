@@ -1,5 +1,5 @@
 # To update the server
-- cd to folder
+- cd to /home folder
 - `git status` to check if there are any pending changes (if there are just stash them for now... or delete them)
 - `git pull` to pull latest changes from here
 - `systemctl stop puma.service` to temp stop the server
